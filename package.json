@@ -1,0 +1,34 @@
+{
+  "name": "discord-v14-template",
+  "version": "2.0.0",
+  "description": "A comprehensive Discord.js V14 bot template with command and event handlers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{js,json,md}\""
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "bot",
+    "template",
+    "v14"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.11.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "nodemon": "^3.0.2",
+    "prettier": "^3.1.1"
+  }
+}
